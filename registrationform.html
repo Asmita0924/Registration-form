@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f2f2f2;
+        }
+
+        #container {
+            border: 5px solid blue;
+            width: 400px;
+            padding: 20px;
+            background-color: white;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        .logo {
+            width: 80px;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        h1 {
+            color: red;
+            text-align: center;
+            margin-top: 100px; /* extra top margin so logo doesn't overlap */
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        select {
+            flex: 1;
+            padding: 5px;
+        }
+
+        .gender-column,
+        .language-column {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin: 5px 0 15px 0;
+        }
+
+        .button-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .submit-btn,
+        .reset-btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background-color: green;
+        }
+
+        .reset-btn {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <img src="c:\Users\dhany\Downloads\images.png" alt="CU Logo" class="logo">
+
+        <h1>Registration</h1>
+
+        <form>
+            <div class="input-row">
+                <label for="username">Username:</label>
+                <input type="text" id="username" placeholder="Enter your username">
+            </div>
+
+            <div class="input-row">
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+
+            <label>Gender:</label>
+            <div class="gender-column">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+
+            <label>Languages:</label>
+            <div class="language-column">
+                <label><input type="checkbox" name="lang"> Hindi</label>
+                <label><input type="checkbox" name="lang"> English</label>
+                <label><input type="checkbox" name="lang"> Punjabi</label>
+            </div>
+
+            <label for="country">Country:</label>
+            <select id="country">
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+            </select>
+
+            <div class="button-row">
+                <button type="submit" class="submit-btn">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
